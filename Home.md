@@ -1,3 +1,8 @@
 Welcome to the CodeCatchers wiki!
 
-Story points are representative of the hours it will take to complete.
+Product Backlog is completed under the project Section.
+Story points represent the hours it will take to complete the task.
+
+User Interface Mockups and Storyboard Sequences have their own page with a link to the Figma
+
+Object-Oriented Analysis has its own page for the CRC cards' detail

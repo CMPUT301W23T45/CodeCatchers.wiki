@@ -1,4 +1,6 @@
 A doc of the CRC cards is linked.
+[CodeCatcher - CRC.pdf](https://github.com/CMPUT301W23T45/CodeCatchers/files/10717890/CodeCatcher.-.CRC.pdf)
+
 
 Here is the copy of the CRC cards for this project.
 

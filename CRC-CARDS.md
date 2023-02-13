@@ -16,7 +16,7 @@ Displays number of QR codes in wallet to player.
 
 **NAME:** Leaderboard 
 **Collaborators:** Player, Account, Player Glossary, Friends List, player wallet
-******Responsibilities: ******
+**Responsibilities: **
 Allows Access to other player’s accounts.
 Displays scores of all players in the glossary and orders them by highest score. 
 Identifies players in users' friends list.

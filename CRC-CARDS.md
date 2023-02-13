@@ -4,7 +4,7 @@ Here is the copy of the CRC cards for this project.
 
 **NAME:** Player Wallet
 **Collaborators:** QR Code, Player, Account, QR Code Glossary
-**Responsibilities:** 
+**Responsibilities: **
 Stores player’s QR codes. 
 returns the highest and lowest scores. 
 Allows the account to access the total score.

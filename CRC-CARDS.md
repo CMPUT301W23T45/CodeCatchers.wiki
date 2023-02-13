@@ -5,14 +5,14 @@ Here is the copy of the CRC cards for this project.
 **NAME:** Player Wallet
 **Collaborators:** QR Code, Player, Account, QR Code Glossary
 **Responsibilities: **
-Stores player’s QR codes. 
-returns the highest and lowest scores. 
-Allows the account to access the total score.
-Allows players to delete and add new QR codes. 
-Allows access and displays QR code attributes (Name and Visual representation).
-Displays QR code scores to player.
-Displays Total Score to player.
-Displays number of QR codes in wallet to player.
+* Stores player’s QR codes. 
+* returns the highest and lowest scores. 
+* Allows the account to access the total score.
+* Allows players to delete and add new QR codes. 
+* Allows access and displays QR code attributes (Name and Visual representation).
+* Displays QR code scores to player.
+* Displays Total Score to player.
+* Displays number of QR codes in wallet to player.
 
 **NAME:** Leaderboard 
 **Collaborators:** Player, Account, Player Glossary, Friends List, player wallet

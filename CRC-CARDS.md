@@ -3,9 +3,7 @@ A doc of the CRC cards is linked.
 Here is the copy of the CRC cards for this project.
 
 **NAME:** Player Wallet
-**Collaborators:**
-***
- QR Code, Player, Account, QR Code Glossary
+**Collaborators:** QR Code, Player, Account, QR Code Glossary
 **Responsibilities: **
 * Stores player’s QR codes. 
 * returns the highest and lowest scores. 

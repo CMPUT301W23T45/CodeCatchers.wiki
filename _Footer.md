@@ -1,1 +1,0 @@
-meeting 2023/03/09 went over bugs occurring - and fixed them 

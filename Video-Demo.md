@@ -1,3 +1,10 @@
+How the app works:  (Video 1)
+  https://drive.google.com/file/d/1LIYs2ZLaXlWTCIhiXTl271BIS0QIc97b/view?usp=share_link
+
+Demo on the delete button: (Video 2)
+  https://drive.google.com/file/d/1gakl58Wob0QmxCOXoZFwhmdNCcYp5dTT/view?usp=share_link
+
+
 This is what is shown in the demo Video: (Video 1)
 1.  App is loaded.
         a. Loaded to the camera to quickly scan a QR code.
